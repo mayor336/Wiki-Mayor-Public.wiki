@@ -10,5 +10,5 @@
 
 
 
-[Space Invaders 1978](https://www.youtube.com/watch?v=UZlEXl9xgR8) 1. (2:20)
+[Space Invaders 1978](https://www.youtube.com/watch?v=UZlEXl9xgR8) (2:20)
 
